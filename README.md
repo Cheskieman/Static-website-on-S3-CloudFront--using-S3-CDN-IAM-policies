@@ -1,10 +1,26 @@
 # Static-website-on-S3-CloudFront--using-S3-CDN-IAM-policies
 
-## A complete step-by-step guide on how to 
+## A step-by-step guide to creating an S3 bucket and deploying it as a static website using CloudFront
 
 ### This project will demonstrate how to:
 
+* Create an S3 Bucket
+
 #### Step-by-Step Instruction Guidance
+
+**Create an S3 Bucket**
+
+* Select by searching S3 from the AWS Searchbar
+
+* Select General-purpose buckets from the left-hand navigation panel
+
+* Select the Create bucket button
+
+* Give the Bucket a name
+
+* Select the Create bucket button at the bottom
+
+* 
 
 
 
