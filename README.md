@@ -1,4 +1,4 @@
-# Static-website-on-S3-CloudFront--using-S3-CDN-IAM-policies
+#Deploy-a-static-website-on-S3-with-CloudFront-CDN Project #2
 
 ## A step-by-step guide to creating an S3 bucket and deploying it as a static website using CloudFront
 
